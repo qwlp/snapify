@@ -1,0 +1,80 @@
+body {
+    font-family: "Pixelify Sans", sans-serif;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background-color: #fff9f9;
+    box-sizing: border-box;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    padding-top: 5px;
+    bottom: 0;
+    text-align: center;
+    color: #886365;
+    font-size: small;
+}
+
+.photo-container {
+    padding: 1em;
+    position: relative;
+    max-width: 100%;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.posephotos {
+    display: grid;
+    grid-gap: 10px;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: auto;
+    grid-auto-flow: dense;
+}
+
+.pose-item {
+    display: block;
+    break-inside: avoid;
+}
+
+.pose-item, .pose-content {
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.pose-item img {
+    width: 100%;
+    height: 300px; /* to set a fixed height for all images */
+    object-fit: cover; /* ensures that the image fills the area while maintaining aspect ratio */
+}
+
+/* for mobile responsiveness */ 
+
+@media (max-width: 599px) {
+    .posephotos {
+        grid-template-columns: repeat(1, 1fr); /* 1 image per row */
+    }
+}
+
+@media (min-width: 600px) {
+    .posephotos {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (min-width: 900px) {
+    .posephotos {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.pose-item img {
+    filter: drop-shadow(0px 2px 2px rgba(0, 0, 0, .3));
+    transition: filter .25s ease-in-out;
+}
+
+.pose-item:hover img {
+    filter: drop-shadow(0px 5px 5px rgba(0, 0, 0, .3));
+}

@@ -1,0 +1,146 @@
+body {
+  font-family: "Pixelify Sans", sans-serif;
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background-color: #fff9f9;
+  box-sizing: border-box;
+}
+
+hr {
+  margin-bottom: 10px;
+}
+
+.designs {
+  padding: 20px;
+  text-align: center;
+}
+
+.designs h1 {
+  font-family: "Pixelify Sans", sans-serif;
+  font-size: 35px;
+  font-weight: 450;
+  color: #886365;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+}
+
+.designs h2 {
+  font-family: "Pixelify Sans", sans-serif;
+  font-size: 25px;
+  font-weight: 400;
+  color: #886365;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+  padding-bottom: 30px;
+}
+
+.designs h3 {
+  font-family: "Pixelify Sans", sans-serif;
+  font-size: 25px;
+  font-weight: 400;
+  color: #886365;
+  margin-top: 50px;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+  padding-bottom: 30px;
+}
+
+nav {
+  background-color: #fff;
+  padding: 5px;
+  text-align: center;
+  box-shadow: 0 5px 5px #c9a4a0;
+  min-width: 100%;
+  width: fit-content;
+}
+
+nav ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 10;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+nav ul li {
+  margin: 10px 5px;
+  text-align: center;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #886365;
+  font-size: x-large;
+  padding: 5px 90px;
+  border: 4.5px solid #bb8e8f;
+  border-radius: 25px;
+  background-color: #eddddd;
+  transition: all 0.2s ease;
+  display: block;
+}
+
+nav ul li a:hover {
+  background-color: #e0c0bd;
+  padding: 12px 110px;
+  font-size: 1.5em;
+}
+
+
+.designs {
+  padding: 20px;
+  text-align: center;
+}
+
+.Available-Frames {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.Available-Frames img {
+  max-width: 200px;
+  height: 400px;
+  border: 2px solid #000000;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px #886365;
+  transition: transform 0.3s ease;
+}
+
+.Available-Frames img:hover {
+  transform: scale(1.1);
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding-top: 5px;
+  bottom: 0;
+  text-align: center;
+  color: #886365;
+  font-size: small;
+}
+
+/* for mobile responsiveness */ 
+
+@media (max-width: none) {
+  nav ul {
+    flex-direction: row;
+  }
+
+  nav ul li {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  nav ul li a {
+    font-size: 1.2rem;
+    padding: 15px;
+  }
+}

@@ -1,0 +1,168 @@
+/* foundational styles for all pages */
+:root {
+  --primary-color: #886365;
+  --secondary-color: #bb8e8f;
+  --background-color: #fff9f9;
+  --button-bg: #eddddd;
+  --button-hover: #e0c0bd;
+  --border-radius: 25px;
+  --transition-speed: 0.2s;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Pixelify Sans", sans-serif;
+  background-color: var(--background-color);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+}
+
+/* css for nav bar*/
+
+nav {
+  background-color: #fff;
+  padding: 5px;
+  text-align: center;
+  box-shadow: 0 5px 5px #c9a4a0;
+  min-width: 100%;
+  width: fit-content;
+}
+
+nav ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 10;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+nav ul li {
+  margin: 10px 5px;
+  text-align: center;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #886365;
+  font-size: x-large;
+  padding: 5px 90px;
+  border: 4.5px solid #bb8e8f;
+  border-radius: 25px;
+  background-color: #eddddd;
+  transition: all 0.2s ease;
+  display: block;
+}
+
+nav ul li a:hover {
+  background-color: #e0c0bd;
+  padding: 12px 110px;
+  font-size: 1.5em;
+}
+
+
+/* Common Button Styles */
+.button {
+  font-family: "Pixelify Sans", sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  padding: 10px 20px;
+  color: var(--primary-color);
+  border: 2px solid var(--secondary-color);
+  border-radius: var(--border-radius);
+  background-color: #fff;
+  cursor: pointer;
+  text-align: center;
+  transition: all var(--transition-speed) ease;
+}
+
+.button:hover {
+  background-image: linear-gradient(to right, #f3e4e5, #ffaab8);
+  transform: scale(1.05);
+}
+
+/* css for footer */
+footer {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding: 10px 0;
+  text-align: center;
+  color: var(--primary-color);
+  font-size: small;
+  margin-top: auto;
+}
+
+/* containers */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* headers */
+h1, h2, h3 {
+  color: var(--primary-color);
+  font-weight: 200;
+  font-family: "Pixelify Sans", sans-serif;
+  text-align: center;
+  margin: 20px 0;
+}
+
+/* for mobile responsiveness */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  nav ul li {
+    width: 90%;
+    margin: 5px 0;
+  }
+
+  nav ul li a {
+    font-size: 1.2rem;
+    padding: 8px 40px;
+  }
+
+  nav ul li a:hover {
+    padding: 10px 50px;
+    font-size: 1.3rem;
+  }
+
+  .container {
+    padding: 10px;
+  }
+}
+
+/* for mobile responsiveness */
+
+@media (max-width: 480px) {
+  nav ul li a {
+    font-size: 1.1rem;
+    padding: 6px 30px;
+  }
+
+  nav ul li a:hover {
+    padding: 8px 40px;
+    font-size: 1.2rem;
+  }
+
+  .button {
+    font-size: 0.9rem;
+    padding: 8px 16px;
+  }
+}

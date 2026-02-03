@@ -1,0 +1,287 @@
+body {
+  font-family: "Pixelify Sans", sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  background-color: #fff;
+  box-sizing: border-box;
+  flex-direction: column;
+  align-items: center;
+  overflow-x: hidden;
+}
+
+h2 {
+  color: #886365;
+  font-weight: 200;
+  font-family: "Pixelify Sans", sans-serif;
+  padding-top: 0px;
+  text-align: center;
+}
+
+nav {
+  background-color: #fff;
+  padding: 5px;
+  text-align: center;
+  box-shadow: 0 5px 5px #c9a4a0;
+  min-width: 100%;
+  width: fit-content;
+}
+
+nav ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 10;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+nav ul li {
+  margin: 10px 5px;
+  text-align: center;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #886365;
+  font-size: x-large;
+  padding: 5px 90px;
+  border: 4.5px solid #bb8e8f;
+  border-radius: 25px;
+  background-color: #eddddd;
+  transition: all 0.2s ease;
+  display: block;
+}
+
+nav ul li a:hover {
+  background-color: #e0c0bd;
+  padding: 12px 110px;
+  font-size: 1.5em;
+}
+
+/* preview page styles */
+.preview-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  margin: 20px;
+  padding: 0 20px;
+  width: 100%;
+  max-width: 1200px;
+  box-sizing: border-box;
+}
+
+#finalStrip {
+  max-width: 200px;
+  max-height: 600px;
+  box-shadow: 0 4px 8px var(--primary-color);
+}
+
+.customization-options {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 800px;
+  margin: 0;
+}
+
+.frame-selection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.frame-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 10px;
+  width: 100%;
+}
+
+.frame-option-button {
+  font-family: "Pixelify Sans", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  padding: 8px;
+  border-radius: var(--border-radius);
+  background-color: white;
+  border: 2px solid var(--secondary-color);
+  color: var(--primary-color);
+  cursor: pointer;
+  text-align: center;
+  width: 100%;
+}
+
+.frame-option-button:hover{
+  background-image: linear-gradient(to right, #f3e4e5, #ffaab8);
+  transform: scale(1.05);
+}
+
+.filter-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  gap: 10px;
+  width: 100%;
+}
+
+.filter-option-button {
+  font-family: "Pixelify Sans", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  padding: 8px;
+  border-radius: var(--border-radius);
+  background-color: white;
+  border: 2px solid var(--secondary-color);
+  color: var(--primary-color);
+  cursor: pointer;
+  text-align: center;
+  width: 100%;
+}
+
+.filter-option-button:hover{
+  background-image: linear-gradient(to right, #f3e4e5, #ffaab8);
+  transform: scale(1.05);
+}
+
+hr {
+  width: 100%;
+  max-width: 800px;
+  margin: 20px 0;
+  border-color: var(--secondary-color);
+}
+
+.action-options {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 800px;
+}
+
+.download-button,
+.retake-button {
+  font-family: "Pixelify Sans", sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  padding: 10px 20px;
+  color: #886365;
+  border: 2px solid #d78e8e;
+  border-radius: 100px;
+  background-color: #fff;
+  cursor: pointer;
+  text-align: center;
+  width: 100%;
+  max-width: 300px;
+  transition: all 0.2s ease;
+}
+
+.download-button:hover,
+.retake-button:hover {
+  background-image: linear-gradient(to right, #f3e4e5, #ffaab8);
+  transform: scale(1.05);
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding: 10px 0;
+  text-align: center;
+  color: #886365;
+  font-size: small;
+  margin-top: 20px;
+}
+
+#photoCanvas {
+  display: none; /*for processing*/
+}
+
+.upload-container {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.upload-button {
+  background-color: #caa3a2;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  margin: 10px 0;
+  transition: background-color 0.3s ease;
+}
+
+.upload-button:hover {
+  background-color: #b88e8d;
+}
+
+#uploadStatus {
+  margin: 10px 0;
+  color: #666;
+  font-size: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  nav ul li {
+    width: 90%;
+    margin: 5px 0;
+  }
+
+  nav ul li a {
+    font-size: 1rem;
+    padding: 8px 15px;
+  }
+
+  .preview-container {
+    margin: 10px;
+    padding: 0 10px;
+  }
+
+  .frame-options,
+  .filter-options {
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  }
+}
+
+/* for mobile responsiveness */
+
+@media (max-width: 480px) {
+  nav ul li a {
+    font-size: 0.9rem;
+    padding: 6px 12px;
+  }
+
+  .frame-options,
+  .filter-options {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .frame-option-button,
+  .filter-option-button {
+    font-size: 0.8rem;
+    padding: 6px;
+  }
+
+  .download-button,
+  .retake-button {
+    font-size: 0.9rem;
+    padding: 8px 16px;
+  }
+}

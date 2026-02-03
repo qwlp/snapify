@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Preview - Snapify</title>
+    <link rel="stylesheet" href="../styles/base.css" />
+    <link rel="stylesheet" href="../styles/preview.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet"/>
+  </head>
+  <body>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="pose-inspiration.html">Poses</a></li>
+        <li><a href="frame-designs.html">Frame Designs</a></li>
+        <li><a href="shoot.html">1, 2, 3, Shoot!</a></li>
+      </ul>
+    </nav>
+
+    <div class="container">
+      <div class="preview-container">
+        <img
+          id="finalStrip"
+          alt="Photostrip preview"
+          style="max-width: 200px; max-height: 600px"
+        />
+        <div class="customization-options">
+          <div class="frame-selection">
+            <h2>Select a Frame Design!</h2>
+            <div class="frame-options" id="frameOptions"></div>
+
+            <h2>Maybe a filter too?</h2>
+            <div class="filter-options" id="filterOptions"></div>
+          </div>
+          <hr />
+          <div class="action-options">
+            <button class="button download-button" onclick="downloadPhotos()">
+              Download Strip! 📥
+            </button>
+            <button class="button retake-button" onclick="retakePhotos()">
+              Retake Photos! 🔙
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <canvas id="photoCanvas" width="200" height="600"></canvas>
+
+    <script src="../scripts/preview.js"></script>
+    <footer>
+      <p>EST 25' | SNAPIFY</p>
+    </footer>
+  </body>
+</html>

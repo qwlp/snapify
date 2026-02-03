@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shoot! - Snapify</title>
+    <link rel="stylesheet" href="../styles/base.css" />
+    <link rel="stylesheet" href="../styles/shootstyles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="pose-inspiration.html">Poses</a></li>
+        <li><a href="frame-designs.html">Frame Designs</a></li>
+        <li><a href="shoot.html">1, 2, 3, Shoot!</a></li>
+      </ul>
+    </nav>
+    <div class="container">
+      <h1>Start Capturing your Photos!</h1>
+
+      <div class="flex-container">
+        <div class="video-container">
+          <video id="video" autoplay></video>
+          <div
+            id="timer-countdown-overlay"
+            class="timer-countdown-overlay"
+          ></div>
+          <div class="video-controls">
+            <input type="number" id="timer" min="0" placeholder="Timer (sec)" class="timer-input" />
+            <button id="capture-btn" class="button">Capture!</button>
+            <div class="upload-container">
+              <input
+                type="file"
+                id="imageUpload"
+                accept="image/*"
+                multiple
+                style="display: none"
+              />
+              <button id="upload-btn" class="button" onclick="triggerFileUpload()">
+                Upload Your Photos Instead 📸
+              </button>
+              <p id="uploadStatus"></p>
+            </div>
+          </div>
+        </div>
+        <div id="photo-slots" class="photo-slots">
+          <div class="photo-slot" id="slot-1"></div>
+          <div class="photo-slot" id="slot-2"></div>
+          <div class="photo-slot" id="slot-3"></div>
+          <div class="photo-slot" id="slot-4"></div>
+        </div>
+      </div>
+      <button id="done-btn" class="button" style="display: none">Done!</button>
+    </div>
+
+    <footer>
+      <p>EST 25' | SNAPIFY</p>
+    </footer>
+
+    <script src="../scripts/shoot.js"></script>
+  </body>
+</html>
